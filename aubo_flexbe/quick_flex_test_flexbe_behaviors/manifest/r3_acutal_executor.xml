@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<behavior name="r3_acutal_executor">
+
+    <executable package_path="quick_flex_test_flexbe_behaviors.r3_acutal_executor_sm" class="r3_acutal_executorSM" />
+    <tagstring>executor, r3</tagstring>
+    <author>Roman</author>
+    <date>February 13, 2026</date>
+    <description>
+        Executor for r3 robot – performs a sequence of pick-and-place operations.
+    </description>
+
+
+    <!-- Contained Behaviors -->
+
+    <!-- Available Parameters -->
+
+</behavior>
